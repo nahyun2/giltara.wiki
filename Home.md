@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>giltara</h1>
+<!--StartFragment--><html><head></head><body><h1>길따라</h1>
 <p>중장년이 TV 여행 프로그램에 나온 코스를 자신의 조건에 맞게 바꿔, 예약과 이동까지 한 번에 준비할 수 있는 웹앱</p>
 <ul>
 <li><strong>배포 URL</strong>: https://giltara.vercel.app</li>
